@@ -1,0 +1,216 @@
+@import url('https://cdn.jsdelivr.net/npm/@fontsource-variable/pixelify-sans@5.3.0/index.css');
+@import url('https://cdn.jsdelivr.net/npm/@fontsource/archivo-black@5.3.0/index.css');
+
+body{
+    margin: 0; 
+    background-color:#1E293B;}
+
+header div{background-color:rgb(206, 206, 206);}
+
+h1{
+    font-family: "Archivo Black", sans-serif;
+    font-size: 2.5rem;
+    font-style: normal;
+}
+
+div div{
+    display: flex;
+    align-items: center;
+    justify-content:center;}
+
+nav, p {
+    font-family: 'Pixelify Sans Variable', serif;;
+    font-style: normal;
+}
+
+p a {
+    color: #F43F5E;
+    font-weight: bold;
+    text-decoration: none;}
+
+footer {
+    color: rgb(93, 156, 185);}
+
+.img_footer{
+    width: 45px;
+    height: auto;}
+
+.img_hobby{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 1000px; 
+    height: 200px;
+    border-radius: 1rem;}
+
+.img_menu_accueil{
+    width: 215px;
+    height: auto;}
+
+
+.img_carte_origine {
+    width: 750px;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;}
+
+.img_header_premices{
+    width: 70px;
+    height: auto;}
+
+.img_header_croix {
+    width: 75px;
+    height: auto;}
+
+
+.div_footer{
+    display: flex;
+    align-items: center;
+    justify-content:center}
+
+header nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 2em;
+    font-weight: bold;
+    margin-left: 0.5em;
+    margin-right: 0.5em;
+    border: 0.125rem solid black;
+    padding:0.25em;
+    border-top-left-radius:1.5rem;
+    border-top-right-radius:1.5rem;
+    background-color: rgb(138, 96, 12);
+    text-transform: uppercase;}
+
+header nav {
+    text-align: center;
+    margin-top: 35px;}
+
+main nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 1.6em;
+    font-weight: bold;
+    margin-left: 0.5em;
+    text-transform: uppercase;}
+
+
+.menu_accueil1 {
+    border: 0.125em solid black;
+    margin-top: 0.30em;
+    background-color:rgb(229, 158, 16);
+    border-radius: 1rem;
+    width: 15rem;
+    height: 9rem;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;     
+    justify-content: center; }
+
+.menu_accueil2 {
+    display: flex;
+    flex-direction: column;  
+    gap: 0.5rem;
+    border: 0.125em solid black;
+    padding: 1.5em;
+    margin-top: 0.30em;
+    background-color: rgb(228, 228, 228);
+    border-radius: 1rem;
+    width: 12rem;
+    height: 12rem;
+    flex-shrink: 0;}
+
+.menu_accueil3 {
+    border: 0.125em solid black;
+    margin-top: 0.30em;
+    background-color:rgb(229, 158, 16);
+    border-radius: 1rem;
+    width: 15rem;
+    height: 9rem;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;     
+    justify-content: center; 
+}
+
+.menu_gauche_accueil {
+    display: flex;
+    flex-direction: column;   
+    gap: 0.5rem;                
+    padding-left: 1rem;       
+}
+
+.menu_droit_cv {
+    border: 0.125em solid black;
+    padding: 2em;
+    margin-top: 0.30em;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    background-color: rgb(229, 158, 16);
+    border-radius: 1rem;
+    line-height: 1.5;
+    height: fit-content;
+    width: 30rem;}
+
+
+.txt_principal_cv {
+    border: 0.125em solid black;
+    padding: 2em;
+    margin-top: 0.30em;
+    margin-left: 1rem;
+    background-color: rgb(255, 241, 214);
+    border-radius: 1rem;
+    width: 2402px;
+    line-height: 1.5;
+    font-size: 1.1rem;}
+
+.titre_txt_cv {
+    text-transform: uppercase;
+    font-size:25px ;
+}
+
+
+
+.txt_principal {
+    border: 0.125em solid black;
+    padding: 2em;
+    margin-top: 0.30em;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    background-color:  rgb(229, 158, 16);
+    border-radius: 1rem;
+    line-height: 1.5;
+    width: 89.4rem;
+    height: fit-content;
+    font-size: 1.1rem;}
+
+
+
+.onglet_index_act{
+    color:#F43F5E;
+    margin-left: 1.5rem;}
+
+.onglet_act{
+   background-color: rgb(229, 158, 16);}
+
+
+
+
+
+
+.titre {
+    display: flex;
+    justify-content: space-between;  
+    align-items: center}
+
+
+
+body main p {text-align: justify;}
+
+
+main {display: flex;}
+
+
+
+
